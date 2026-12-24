@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+restore-point.json
+restore-point.json.tmp
+config.json
+ui-config.json
+.DS_Store
+Thumbs.db
